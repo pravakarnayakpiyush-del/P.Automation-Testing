@@ -1,0 +1,11 @@
+Feature: Automation Practice Form
+
+  Scenario: Fill user details form
+
+    Given User opens the automation practice website
+    When User enters name as "Piyush"
+    And User enters email as "piyush@test.com"
+    And User enters phone as "9876543210"
+    And User enters address as "Bhubaneswar"
+    And User selects male gender
+    Then Form details should be entered successfully
